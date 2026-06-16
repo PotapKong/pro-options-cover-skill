@@ -1,0 +1,14 @@
+.env
+.venv/
+__pycache__/
+*.pyc
+output/*.png
+output/*.jpg
+output/*.jpeg
+output/*.webp
+!output/.gitkeep
+references/**/*.png
+references/**/*.jpg
+references/**/*.jpeg
+references/**/*.webp
+!references/**/.gitkeep
