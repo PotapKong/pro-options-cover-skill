@@ -33,7 +33,7 @@ Generate images only through OpenAI `gpt-image-2`.
 
 Load only the files needed for the task:
 
-- Always read `style/visual-style.md`, `style/prompt-rules.md`, `style/negative-rules.md`, `style/safe-zones.md`, and `style/formats.md`.
+- Always read `style/visual-style.md`, `style/prompt-rules.md`, `style/negative-rules.md`, `style/safe-zones.md`, `style/platform-safe-zones.md`, and `style/formats.md`.
 - Read one format prompt from `prompts/`.
 - For "Что посмотреть? Интервью с трейдерами", read `prompts/interview-selection.md`.
 - For risk-management topics, also read `prompts/risk-options.md`.

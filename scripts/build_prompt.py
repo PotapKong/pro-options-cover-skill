@@ -8,10 +8,20 @@ BRAND_DEFAULT = "ПРО ОПЦИОНЫ"
 
 FORMAT_NOTES = {
     "reels": "Vertical 9:16 cover, keep critical text in central safe zone, never below 78% height.",
+    "reels_cover": "Vertical 9:16 cover, keep critical text in central safe zone, never below 78% height.",
     "horizontal": "Horizontal 16:9 post, main headline in upper third.",
+    "horizontal_post": "Horizontal 16:9 post, main headline in upper third.",
     "square": "Square 1:1 post, strong centered or upper-half headline.",
+    "square_post": "Square 1:1 post, strong centered or upper-half headline.",
     "youtube": "YouTube thumbnail, huge mobile-readable headline, avoid bottom-right critical text.",
+    "youtube_thumbnail": "YouTube thumbnail, huge mobile-readable headline, avoid bottom-right critical text.",
     "telegram": "Telegram card generated at 1200x640 for downstream crop to 1200x630.",
+    "telegram_landscape": "Telegram card generated at 1200x640 for downstream crop to 1200x630.",
+    "instagram_feed_portrait": "Instagram feed portrait 4:5, keep title in the central 70% of the canvas.",
+    "instagram_landscape": "Instagram landscape preview, very large text and center-weighted composition.",
+    "dzen_cover": "Dzen 16:9 cover, keep critical content inside central 4:3 safe-zone.",
+    "vk_post": "VK post/preview, keep critical text away from all four edges.",
+    "universal_social_preview": "Universal 16:9 social preview, robust center-weighted composition.",
 }
 
 

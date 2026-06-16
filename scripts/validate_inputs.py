@@ -8,10 +8,20 @@ MAX_IMAGE_BYTES = 50 * 1024 * 1024
 
 FORMAT_SIZES = {
     "reels": "1024x1536",
+    "reels_cover": "1024x1536",
     "horizontal": "1536x864",
+    "horizontal_post": "1536x864",
     "square": "1024x1024",
+    "square_post": "1024x1024",
     "youtube": "1536x864",
+    "youtube_thumbnail": "1536x864",
     "telegram": "1200x640",
+    "telegram_landscape": "1200x640",
+    "instagram_feed_portrait": "1088x1360",
+    "instagram_landscape": "1200x640",
+    "dzen_cover": "1200x672",
+    "vk_post": "1536x864",
+    "universal_social_preview": "1536x864",
 }
 
 

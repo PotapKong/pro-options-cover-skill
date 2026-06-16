@@ -21,11 +21,28 @@ from validate_inputs import (
 
 
 MODEL = "gpt-image-2"
+FORMAT_CHOICES = [
+    "reels_cover",
+    "youtube_thumbnail",
+    "horizontal_post",
+    "telegram_landscape",
+    "square_post",
+    "instagram_feed_portrait",
+    "instagram_landscape",
+    "dzen_cover",
+    "vk_post",
+    "universal_social_preview",
+    "reels",
+    "horizontal",
+    "square",
+    "youtube",
+    "telegram",
+]
 
 
 def parse_args() -> argparse.Namespace:
     parser = argparse.ArgumentParser(description="Generate a Pro Options cover with OpenAI gpt-image-2 only.")
-    parser.add_argument("--format", required=True, choices=["reels", "horizontal", "square", "youtube", "telegram"])
+    parser.add_argument("--format", required=True, choices=FORMAT_CHOICES)
     parser.add_argument("--title", required=True)
     parser.add_argument("--subtitle", default="")
     parser.add_argument("--brand", default=BRAND_DEFAULT)
